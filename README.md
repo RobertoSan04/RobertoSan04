@@ -1,93 +1,52 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hey!&height=100&section=header"/>
+# Roberto Sánchez Santoyo
+
+B.S. in Computer Science at **UANL (FCFM)**, Monterrey, Mexico · Expected graduation: May 2028\
+Software engineering and machine learning · Looking for **SWE internships (2027)**
+
+## About
+
+I like understanding how things work under the hood, like compilers and search algorithms, and working with
+real, messy data. This year I built part of a team compiler, implemented seven graph search algorithms with
+tests and CI, and spent a summer doing symbolic regression research on hospital data.
+
+## Featured projects
+
+**[mid-pia](https://github.com/AADavilaGonzalez/mid-pia)** · Python, llvmlite (LLVM), pytest · Compilers course, team of 6\
+A compiler in Python that lexes, parses, semantically analyzes and JIT-compiles programs to LLVM IR.\
+I implemented the **lexer** and its unit tests. The team codebase has 120+ pytest tests across every phase.
+
+**[search-algorithms](https://github.com/RobertoSan04/search-algorithms)** · Python, pytest, GitHub Actions\
+Seven graph search algorithms (BFS, DFS, UCS, DLS, IDS, Greedy Best-First, A*) with an interactive CLI,\
+a design that separates algorithm logic from graph I/O, and a test suite that runs on CI.
+
+**[clinical-symbolic-regression](https://github.com/RobertoSan04/clinical-symbolic-regression)** · Python, PySR, pandas, scikit-learn · Apr–Aug 2026\
+Undergraduate research with Hospital Universitario: a 3-variable formula for blood volume processed in CD34+\
+apheresis, from 116 clinical records. Test R² 0.53 vs. 0.57 for a 35-coefficient linear baseline.
+
+**[datathon2026](https://github.com/AADavilaGonzalez/datathon2026)** · Python, pandas, scikit-learn, Gradio · DSC x Hey Banco Datathon 2026, team of 4\
+Hey Score: a 0–100 financial health score across 5 dimensions for 15,025 users, plus K-Means user segments.\
+I built the data pipeline and feature engineering over 850k+ rows of synthetic banking data.
+
+## Tech
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" title="C" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="30" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="30" height="30"/>
 </p>
 
-<h1 align="center">
-  My Social Network
-</h1>
+**Languages:** Python, Java, C++, C, SQL\
+**Libraries:** pandas, NumPy, scikit-learn, PySR, llvmlite, Gradio\
+**Tools:** Git, GitHub Actions, pytest, uv, Docker, Linux, Jupyter
 
-<!--
-<p align="center">
-<a href="https://piyushmalhotra.netlify.app/">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166972883-f5f1d88c-0246-4374-88ac-ded0f2cf0699.png"/>
-</a>
--->
-<a href="https://www.linkedin.com/in/robertosanchezs/">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166973395-19676cd8-f8ec-4abf-83ff-da8243505b82.png"/>
-</a>
-<!--
-<a href="https://thepiyushmalhotra.medium.com/">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166973962-d05d145a-b6a0-4643-bd3d-5ac845679367.png"/>
-</a>
-<a href="https://dev.to/thepiyushmalhotra">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166974096-7aeecad4-483e-4c85-983f-f4b37b3f794e.png"/>
-</a>
--->
-<a href="https://x.com/betosanchez2004">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166974271-91dfa250-d70b-4cb9-8707-f1bda1b708c3.png"/>
-</a>
-<a href="https://www.instagram.com/betosanchez2004/">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166974368-9798f39f-1f46-499c-b14e-81f0a3f83a06.png"/>
-</a>
-</p>
+## Contact
 
----
-
-<h2> 👨🏻‍💻 &nbsp;A Little Bit About Me</h2>
-
-```yaml
-name: Roberto Sanchez Santoyo
-located_in: Monterrey, Mexico
-education:
-  [
-    "Self-Taught Developer",
-    "Student of Computer Science at Autonomous University of Nuevo León",
-  ]
-fields_of_interests:
-  [
-    "Data Science",
-    "Machine Learning",
-    "Software Development",
-    "App Development"
-
-  ]
-main_languages: [Python, C]
-currently_learning: ["C++, Java, R, SQL"]
-```
-
----
-
-<h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2>
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="cLang" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="45" height="45"/>
-<!--
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original-wordmark.svg" alt="VueJS" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="php" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain-wordmark.svg" alt="Laravel" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="45" height="45"/>
--->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" alt="linux" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-<!--
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="bash" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="45" height="45"/>
-</p>
--->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-robertosanchezs-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robertosanchezs/)
+[![Email](https://img.shields.io/badge/Email-robertosanchezsantoyo%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:robertosanchezsantoyo@gmail.com)
